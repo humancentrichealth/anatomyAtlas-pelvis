@@ -1,0 +1,38 @@
+{
+  "schema": "humancentrichealth.emf-chromophore-fit/v4",
+  "slug": "bony_pelvis",
+  "tissue_profile": "skeletal",
+  "surface_rgba_textures_stored": 0,
+  "emf_field_kind": "0x0100",
+  "spectral_domain_nm": [
+    380.0,
+    780.0
+  ],
+  "observed_d65_reference_stats": {
+    "mean_srgb_for_jakob_uplift_only": [
+      0.6556,
+      0.5986,
+      0.5066
+    ],
+    "p10_srgb": [
+      0.2902,
+      0.2157,
+      0.149
+    ],
+    "p90_srgb": [
+      0.8941,
+      0.851,
+      0.7725
+    ]
+  },
+  "chromophore_volume_fractions": {
+    "oxyhemoglobin_fraction": 0.1699,
+    "deoxyhemoglobin_fraction": 0.0319,
+    "bilirubin_biliverdin_fraction": 0.0349,
+    "hydroxyapatite_mineral_fraction": 0.539,
+    "melanin_lipofuscin_fraction": 0.1205,
+    "water_collagen_scattering_fraction": 0.4291
+  },
+  "optical_ior": 1.56,
+  "subsurface_mean_free_path_mm": 0.85
+}
